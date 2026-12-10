@@ -14,12 +14,12 @@
   - [ ] **TASK-00149** [AI] Run `npm run verify` (`check`, `lint`, tests, client build, release verify, smoke); fix regressions.
   - [ ] **TASK-00150** [AI] Playtest the merged game's audio, mute, save/reload and controls in browser and deployed site before checking this task.
 - [ ] **040** [P2] Audit voice consistency, pronunciation, volume, pauses and audio quality across all characters
-  - [ ] **TASK-00152** [AI] Measure loudness, peak, duration and leading/trailing silence for every approved clip using open-source tools.
+  - [ ] **TASK-00152** [AI] Measure loudness, peak, duration and leading/trailing silence for every approved clip using open-source tools. Partly done 2026-12-10 (duration, loudness, peak, long pauses; exact edge silence not measured): see `audit/VOICE_CLIP_AUDIT.md`.
   - [ ] **TASK-00153** [AI] Flag speaker changes, clipped audio, pronunciation errors and long pauses for listening review.
   - [ ] **TASK-00154** [AI] Apply non-destructive free gain/trim normalisation only with before/after hashes and source preserved.
   - [ ] **TASK-00155** [AI] Test representative character clips in the actual app/game playback mix.
 - [ ] **041** [P2] Check integrity, captions, wrong-file matches and broken URLs for each recording
-  - [ ] **TASK-00157** [AI] Generate a canonical ID→speaker→caption→URL→SHA-256 matrix with no duplicates.
+  - [ ] **TASK-00157** [AI] Generate a canonical ID→speaker→caption→URL→SHA-256 matrix with no duplicates. Partly done 2026-12-10 (ID, speaker, caption, SHA-256, no duplicates; URL column not yet): see `audit/VOICE_CLIP_AUDIT.md`.
   - [ ] **TASK-00158** [AI] Validate all manifest references and content type/length, and audit caption versus text metadata.
   - [ ] **TASK-00159** [AI] Test fail-fast behaviour for swapped voice files, 404, CORS and corrupt ZIP; store report.
   - [ ] **TASK-00160** [AI] Do not close until all required clips in the specified scope pass.
